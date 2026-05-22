@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projeto Web</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body class="bg-gray-300">
+  <div class="w-full mx-auto container bg-red-500">
+    <!-- inicio cabeçalho -->
+    <div class="w-full p-4 flex flex-row">
+      <div class="w-3/12">
+        <img src="imagens/savepoint.png" alt="Logo" class="w-20">
+      </div>
+      <div class="w-9/12">
+        <div class="w-full h-full flex justify-end items-center gap-20 pr-10">
+          <div>
+            <a class="p-5 rounded-xl hover:bg-blue-700 hover:text-white hover:shadow-[0_0_20px_#60a5fa] hover:shadow-blue-400 transition duration-300"
+              href="index.html">Home</a>
+          </div>
+          <div>
+            <a class="p-5 rounded-xl hover:bg-blue-700 hover:text-white hover:shadow-[0_0_20px_#60a5fa] hover:shadow-blue-400 transition duration-300"
+              href="quem-somos.html">Quem somos</a>
+          </div>
+          <div>
+            <a class="p-5 rounded-xl hover:bg-blue-700 hover:text-white hover:shadow-[0_0_20px_#60a5fa] hover:shadow-blue-400 transition duration-300"
+              href="faleconosco.html">Fale conosco</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- fim cabeçalho -->
+
+    <!-- inicio conteudo -->
+    <div class="w-full p-4 flex gap-2 bg-black">
+      <!-- começo contato -->
+
+      <div class="w-1/2 flex flex-col p-4 gap bg-white shadow-[0_0_5px_black] rounded-lg">
+        <h1 class="font-bold text-black text-3xl shadow-[0_0_5px_black] rounded-lg mb-6">
+          Contato
+        </h1>
+
+        <p class="text-lg mb-4 text-black">
+          <i class="bi bi-telephone"></i> (12) 12345-6789
+        </p>
+
+        <p class="text-lg mb-4 text-black">
+          <i class="bi bi-whatsapp"></i> (12) 13131313113
+        </p>
+
+        <p class="text-lg mb-4 text-black">
+          <i class="bi bi-envelope"></i> contato@site.com.br
+        </p>
+
+        <p class="text-lg mb-4 text-black">
+          <i class="bi bi-geo-alt"></i> Rua alguma coisa, 1015 - Taubaté / SP
+        </p>
+      </div>
+
+      <!-- fim contato -->
+
+      <!-- inicio fale conosco -->
+
+      <div class="w-1/2 flex flex-col p-4 gap bg-white shadow-[0_0_5px_black] rounded-lg">
+        <h1 class="font-bold text-center text-black text-3xl shadow-[0_0_5px_black] rounded-lg mb-6">
+          Fale conosco
+        </h1>
+
+        <div class="w-full flex gap-4">
+          <form class="w-full">
+            <div class="mb-4 w-3/4 flex items-center gap-2">
+              <label class="text-black font-bold">Nome: </label>
+              <input type="text" class="w-full p-2 border border-gray-300 rounded-lg" placeholder="Digite seu nome" />
+            </div>
+
+            <div class="w-3/4 flex gap-4">
+              <div class="w-full mb-4 flex items-center gap-2">
+                <label class="text-black font-bold">Telefone: </label>
+                <input type="text" class="w-full p-2 border border-gray-300 rounded-lg"
+                  placeholder="Digite seu telefone">
+                </input>
+              </div>
+            </div>
+            <div class="w-full mb-4 flex items-center gap-2">
+              <label class="text-black font-bold">Email: </label>
+              <input type="email" class="w-full p-2 border border-gray-300 rounded-lg" placeholder="Digite seu email">
+              </input>
+            </div>
+
+            <div class="w-3/4 mb-4 flex flex-col justify-center items-start gap-2">
+              <label class="text-white font-bold min-24">Mensagem: </label>
+              <textarea rows="5" class="w-full p-2 border border-gray-100 rounded-lg"
+                placeholder="Digite sua mensagem"></textarea>
+            </div>
+
+            <div class="w-full">
+              <button class="bg-red-600 text-white py-2 px-4 rounded-lg 
+                hover:bg-red-700 transition cursor-pointer duration-300">
+                Enviar <i class="bi bi-send"></i>
+              </button>
+            </div>
+
+          </form>
+
+        </div>
+
+        <!-- fim fale conosco -->
+      </div>
+    </div>
+    <div class="w-full p-4 flex flex gap-4">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3671.6594947300673!2d-45.56408642380297!3d-23.036271342513096!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ccf91e696b7da7%3A0x531b7ec4bff84e66!2sSenac%20Taubat%C3%A9!5e0!3m2!1spt-BR!2sbr!4v1779450065373!5m2!1spt-BR!2sbr"
+        width="1920" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <!-- começo rodapé -->
+    <footer class="w-full p-4">
+      <div
+        class="container mx-auto bg-black border-4 border-cyan-400 rounded-2xl shadow-[0_0_25px_#00f0ff] p-6 flex flex-col md:flex-row justify-between items-center">
+        <!-- Logo e texto -->
+        <div class="text-center md:text-left">
+          <h2 class="text-2xl font-bold text-cyan-400">Save Point Store</h2>
+
+          <p class="text-gray-400">© 2026 - Todos os direitos reservados</p>
+        </div>
+
+        <!-- Redes sociais -->
+        <div class="flex gap-6 mt-5 md:mt-0 text-3xl">
+          <a href="" class="text-white hover:text-cyan-400 hover:scale-125 transition duration-300">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+          <a href="" class="text-white hover:text-cyan-400 hover:scale-125 transition duration-300">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+
+          <a href="" class="text-white hover:text-cyan-400 hover:scale-125 transition duration-300">
+            <i class="fa-brands fa-discord"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+    <!-- fim rodapé -->
+  </div>
+</body>
+
+</html>

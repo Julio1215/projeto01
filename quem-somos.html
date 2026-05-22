@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projeto Web</title>
+  <!-- Incluir biblioteca CND Tailwind css  -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body class="bg-gray-300">
+  <div class="w-full mx-auto container bg-red-500">
+    <!-- Inicio Cabeçalho -->
+    <div class="w-full p-4 flex flex-row">
+      <div class="w-3/12">
+        <img src="imagens/savepoint.png" alt="Logo" class="w-20">
+      </div>
+      <div class="w-9/12">
+        <div class="w-full h-full flex justify-end items-center gap-20 pr-10">
+          <div>
+            <a class="p-5 rounded-xl hover:bg-blue-700 hover:text-white hover:shadow-[0_0_20px_#60a5fa] hover:shadow-blue-400 transition duration-300"
+              href="index.html">Home</a>
+          </div>
+          <div>
+            <a class="p-5 rounded-xl hover:bg-blue-700 hover:text-white hover:shadow-[0_0_20px_#60a5fa] hover:shadow-blue-400 transition duration-300"
+              href="quem-somos.html">Quem somos</a>
+          </div>
+          <div>
+            <a class="p-5 rounded-xl hover:bg-blue-700 hover:text-white hover:shadow-[0_0_20px_#60a5fa] hover:shadow-blue-400 transition duration-300"
+              href="faleconosco.html">Fale conosco</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Fim do cabeçalho -->
+
+    <!-- Inicio Quem Somos -->
+    <div class="w-full p-2 flex gap-2">
+      <div class="w-1/2  rounded-sm">
+        <img src="https://picsum.photos/1920/1080" alt="" class="rounded-sm border-7 border-black">
+      </div>
+      <div class="w-1/2 flex flex-col gap-2 bg-white">
+        <div>
+          <h1 class=" p-2 text-black font-bold text-4xl">
+            Quem Somos?
+          </h1>
+        </div>
+        <p class="p-2">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste, tempore itaque cum ullam consequatur nobis
+          neque minus sint non amet commodi, eligendi molestiae totam nam ipsa, obcaecati perspiciatis laboriosam?
+          Repellat quas, nisi adipisci impedit nemo eveniet? Explicabo aspernatur tempora at esse vel exercitationem
+          ipsam quos dolorum facilis aut id, voluptate repellat maxime officiis placeat, rerum minima facere temporibus
+          omnis nesciunt veritatis earum eveniet? Mollitia nisi veniam minus rerum repellendus illo ipsa debitis eos
+          deserunt totam, quas, minima beatae eligendi reiciendis ullam explicabo enim fugiat quibusdam ipsum
+          asperiores, ea sequi ab omnis. Provident, similique esse dolore animi tenetur necessitatibus corrupti est?
+        </p>
+
+
+      </div>
+
+    </div>
+    <!-- Fim Quem Somos -->
+
+    <!-- Inicio Instalações -->
+    <div class="w-full flex flex-col gap-2 p-2 bg-black">
+      <div>
+        <h1 class="text-white font-bold text-4xl">
+          Nossas Instalações
+        </h1>
+      </div>
+      <div class="w-full flex gap-2">
+        <!-- Imagens -->
+        <div
+          class="w-3/12 border-6 border-cyan-400 rounded-2xl shadow-[0_0_25px_#00f0ff] flex flex-col md:flex-row justify-between items-center">
+          <img src="https://picsum.photos/500/300" alt="" class="rounded-md">
+        </div>
+        <div
+          class="w-3/12 border-6 border-cyan-400 rounded-2xl shadow-[0_0_25px_#00f0ff] flex flex-col md:flex-row justify-between items-center">
+          <img src="https://picsum.photos/500/300" alt="" class="rounded-md">
+        </div>
+        <div
+          class="w-3/12 border-6 border-cyan-400 rounded-2xl shadow-[0_0_25px_#00f0ff] flex flex-col md:flex-row justify-between items-center">
+          <img src="https://picsum.photos/500/300" alt="" class="rounded-md">
+        </div>
+        <div
+          class="w-3/12 border-6 border-cyan-400 rounded-2xl shadow-[0_0_25px_#00f0ff] flex flex-col md:flex-row justify-between items-center">
+          <img src="https://picsum.photos/500/300" alt="" class="rounded-md">
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- Fim Instalações  -->
+  </div>
+
+  <!-- Inicio Rodapé -->
+  <footer class="w-full p-4">
+    <div
+      class="container mx-auto bg-black border-4 border-cyan-400 rounded-2xl shadow-[0_0_25px_#00f0ff] p-6 flex flex-col md:flex-row justify-between items-center">
+      <!-- Logo e texto -->
+      <div class="text-center md:text-left">
+        <h2 class="text-2xl font-bold text-cyan-400">Save Point Store</h2>
+
+        <p class="text-gray-400">© 2026 - Todos os direitos reservados</p>
+      </div>
+
+      <!-- Redes sociais -->
+      <div class="flex gap-6 mt-5 md:mt-0 text-3xl">
+        <a href="" class="text-white hover:text-cyan-400 hover:scale-125 transition duration-300">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="" class="text-white hover:text-cyan-400 hover:scale-125 transition duration-300">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+
+        <a href="" class="text-white hover:text-cyan-400 hover:scale-125 transition duration-300">
+          <i class="fa-brands fa-discord"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+  <!-- Fim Rodapé -->
+</body>
+
+</html>
